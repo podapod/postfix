@@ -1,5 +1,5 @@
-[aguslr/docker-postfix][1]
-==========================
+[podapod/postfix][1]
+====================
 
 [![docker-pulls](https://img.shields.io/docker/pulls/aguslr/postfix)](https://hub.docker.com/r/aguslr/postfix) [![image-size](https://img.shields.io/docker/image-size/aguslr/postfix/latest)](https://hub.docker.com/r/aguslr/postfix)
 
@@ -72,13 +72,13 @@ Instead of pulling the image from a remote repository, you can build it locally:
 
 1. Clone the repository:
 
-       git clone https://github.com/aguslr/docker-postfix.git
+       git clone https://github.com/podapod/postfix.git
 
 2. Change into the newly created directory and use `docker-compose` to build and
    launch the container:
 
-       cd docker-postfix && docker-compose up --build -d
+       cd postfix && docker-compose up --build -d
 
 
-[1]: https://github.com/aguslr/docker-postfix
+[1]: https://github.com/podapod/postfix
 [2]: https://www.postfix.org/
